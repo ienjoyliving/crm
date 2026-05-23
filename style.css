@@ -1,0 +1,93 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eeede9;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #333;
+    font-family: Impact, sans-serif;
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-search, .select-filter {
+    padding: 10px;
+    border: 3px solid #cecdbf;
+    font-size: 14px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f5f4f2;
+    border: 3px solid #a1a091;
+}
+
+.stats div {
+    text-align: center;
+}
+
+.leads-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: rgb(247, 246, 243);
+    border: 3px solid #a1a091;
+    padding: 15px;
+}
+
+.card.status-new { color: #7d9eb9; }
+.card.status-inWork { color: #bb9a68; }
+.card.status-hot { color: #b36b66; }
+.card.status-closed { color: #76ac77; }
+
+.card-name {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.card-course {
+    color: #3f3f3f;
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-family: Impact, sans-serif;
+}
+
+.card-budget {
+    font-weight: bold;
+    color: #76ac77;
+    margin-bottom: 8px;
+}
+
+.card-status {
+    background: #fffffc;
+    padding: 5px 10px;
+    font-size: 12px;
+    text-align: center;
+    font-family: Impact, sans-serif;
+    border: 2px solid #cecdbf;
+}

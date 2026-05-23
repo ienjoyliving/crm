@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>заявки на обучение</h1>
+        
+        <div class="controls">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="поиск по имени..."
+                class="input-search"
+            >
+
+            <select id="courseFilter" class="select-filter">
+                <option value="">все курсы</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+                <option value="AI">AI</option>
+            </select>
+
+            <select id="sortSelect" class="select-filter">
+                <option value="name-asc">от А до Я</option>
+                <option value="budget-desc">по бюджету ↓</option>
+                <option value="budget-asc">по бюджету ↑</option>
+            </select>
+        </div>
+
+        <div class="stats">
+            <div>заявок: <strong id="leadsCount">0</strong></div>
+            <div>бюджет: <strong id="totalBudget">0 ₽</strong></div>
+        </div>
+
+        <div id="leadsContainer" class="leads-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
